@@ -1,310 +1,193 @@
-<h1 align="center">Hi 👋, I'm Aseem Raheem</h1>
+<div align="center">
 
-<h3 align="center">
-Computer Science Student • AI Enthusiast • Python Developer • Graphic Designer • Digital Marketer
-</h3>
+# Hey, I'm Aseem Raheem 👋
 
-<p align="center">
-  <a href="https://github.com/aseemraheem">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow Me on GitHub"/>
-  </a>
-</p>
+### Computer Science Student | AI & Python Enthusiast | Graphic Designer
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aseemraheem&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/aseemraheem?label=FOLLOWERS&style=for-the-badge&color=0e75b6" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/aseemraheem?label=STARS&style=for-the-badge&color=yellow" alt="Stars"/>
-</p>
+*Learning by building. Exploring technology. Turning ideas into practical projects.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-aseemraheem-181717?style=for-the-badge&logo=github)](https://github.com/aseemraheem)
+[![Profile Views](https://komarev.com/ghpvc/?username=aseemraheem&style=for-the-badge&color=gold&label=PROFILE+VIEWS)](https://github.com/aseemraheem)
+[![Followers](https://img.shields.io/github/followers/aseemraheem?style=for-the-badge&logo=github&color=181717)](https://github.com/aseemraheem?tab=followers)
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science student** passionate about technology, artificial intelligence, software development, creative design, and digital marketing.
+I'm a **Computer Science student at Sindh Madressatul Islam University (SMIU), Karachi**, interested in artificial intelligence, Python development, software engineering, and creative digital work.
 
-I enjoy turning ideas into practical projects while continuously improving my technical and creative skills.
+I enjoy learning through hands-on practice and building projects that help me understand how technology works in real-world situations. Alongside programming, I have an interest in graphic design and digital marketing.
 
-* 🤖 Artificial Intelligence & Machine Learning
-* 🐍 Python Development
-* ⚙️ Automation & APIs
-* 🌐 Web Development
-* 🎨 Graphic Design
-* 📈 Digital Marketing
-* 🧠 Problem Solving
-* 💻 Software Development
-* 🚀 Real-World Projects
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🐍 Practising Python and software development
+- ⚙️ Learning APIs, automation, and application development
+- 🌐 Building and improving web projects
+- 🎨 Working with graphic design and visual communication
+- 📚 Continuously learning through coursework and personal projects
 
-> 💡 **I believe the best way to learn technology is to build something you actually want to use.**
+> **My approach:** Learn the fundamentals, build consistently, and improve with every project.
 
 ---
 
-## 🚀 Currently Working On
+## 🎯 Current Focus
+
+| Area | What I'm working on |
+|---|---|
+| Python | Writing practical programs and building applications |
+| Artificial Intelligence | Exploring AI concepts and AI-powered tools |
+| Automation & APIs | Understanding integrations and workflow automation |
+| Web Development | Improving front-end and back-end fundamentals |
+| Computer Science | Strengthening problem-solving and core CS concepts |
+
+---
+
+## 🧰 Skills & Technologies
+
+*Technologies I've worked with or am exploring. This list reflects my learning journey, not expert-level proficiency in every tool.*
+
+### Programming
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,php" alt="Programming languages" />
+</p>
+
+### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs" alt="Web development technologies" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" alt="Database technologies" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma" alt="Tools and platforms" />
+</p>
+
+### Design & Digital Marketing
+`Adobe Photoshop` · `Adobe Illustrator` · `Figma` · `SEO` · `PPC` · `Social Media Marketing` · `Content Design`
+
+---
+
+## 🚀 Featured Projects
+
+Here are some projects from my learning and development journey. Visit the repositories for source code and implementation details.
+
+### 🔍 SEO & Content Audit Tool
+A web-based tool that checks key on-page SEO elements, including page titles, meta descriptions, heading structure, image alt text, HTTPS, response time, and keyword usage.
+
+**Built with:** `Python` `Flask` `BeautifulSoup`
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/aseemraheem/seo-audit-tool)
 
 ### 🤖 JARVIS 2.0
+A Python-based personal voice assistant project focused on voice interaction, automation, and productivity features.
 
-An AI-powered personal voice assistant built with **Python, automation, and intelligent APIs**.
+**Built with:** `Python` `Speech Recognition` `Text-to-Speech` `Automation`
 
-<a href="https://github.com/aseemraheem/Jarvis-2.0">
-  <img src="https://img.shields.io/badge/🤖%20JARVIS%202.0-View%20Project-0e75b6?style=for-the-badge&logo=github" alt="JARVIS 2.0"/>
-</a>
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/aseemraheem/Jarvis-2.0)
 
-### 🌱 Currently Learning
+### 💰 SpendWise
+A web-based expense tracking application designed to help users organize income, expenses, savings, and financial activity.
 
-`Python` • `Artificial Intelligence` • `Machine Learning` • `APIs` • `Automation` • `Web Development` • `Git & GitHub`
+**Built with:** `HTML` `CSS` `JavaScript`
 
----
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/aseemraheem/spendwise-expense-tracker)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2F6F4E?style=for-the-badge)](https://spendwisebudget.netlify.app)
 
-# 🛠️ Tech Stack
+### 🌐 Client–Server Communication System
+A C++ client-server application demonstrating TCP communication using Winsock2.
 
-### 👨‍💻 Programming Languages
+**Built with:** `C++` `TCP/IP` `Winsock2`
 
-<p align="left">
-  <a href="https://www.python.org/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" height="50" alt="Python"/>
-  </a>
-  <a href="https://www.cprogramming.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="50" height="50" alt="C"/>
-  </a>
-  <a href="https://cplusplus.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="50" height="50" alt="C++"/>
-  </a>
-  <a href="https://www.java.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" height="50" alt="Java"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript"/>
-  </a>
-  <a href="https://www.php.net/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="50" height="50" alt="PHP"/>
-  </a>
-</p>
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/aseemraheem/Computer-Network-Client-Server)
 
-### 🌐 Web Development
+<div align="center">
 
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="50" height="50" alt="HTML5"/>
-  </a>
-  <a href="https://getbootstrap.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="50" height="50" alt="Bootstrap"/>
-  </a>
-  <a href="https://react.dev/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="50" height="50" alt="React"/>
-  </a>
-  <a href="https://nodejs.org/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="50" height="50" alt="Node.js"/>
-  </a>
-</p>
+[![Explore all repositories](https://img.shields.io/badge/EXPLORE_ALL_MY_REPOSITORIES-0e75b6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aseemraheem?tab=repositories)
 
-### 🗄️ Databases
-
-<p align="left">
-  <a href="https://www.mysql.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="55" height="55" alt="MySQL"/>
-  </a>
-  <a href="https://www.mongodb.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="55" height="55" alt="MongoDB"/>
-  </a>
-  <a href="https://www.postgresql.org/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="55" height="55" alt="PostgreSQL"/>
-  </a>
-</p>
-
-### ⚙️ Tools & Technologies
-
-<p align="left">
-  <a href="https://git-scm.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="50" height="50" alt="Git"/>
-  </a>
-  <a href="https://www.docker.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="50" height="50" alt="Docker"/>
-  </a>
-  <a href="https://code.visualstudio.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="50" height="50" alt="VS Code"/>
-  </a>
-  <a href="https://www.figma.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="50" height="50" alt="Figma"/>
-  </a>
-</p>
-
-### 🎨 Design & Marketing
-
-`Adobe Photoshop` • `Adobe Illustrator` • `Figma` • `Graphic Design` • `SEO` • `PPC` • `Social Media Marketing` • `Digital Marketing` • `LinkedIn Optimization`
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=aseemraheem&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
+<div align="center">
 
-### 📈 Contribution Activity
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=aseemraheem&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Aseem's GitHub statistics" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aseemraheem&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aseemraheem&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Aseem Raheem GitHub Activity Graph" />
-</p>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aseemraheem&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-### 🐍 Contribution Graph
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aseemraheem&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/aseemraheem/aseemraheem/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
+</div>
 
----
+### 🐍 Contribution Snake
 
-# 🚀 Featured Projects
+<div align="center">
 
-## 🔍 SEO & Content Audit Tool
+<!-- To enable this animation, configure the GitHub Actions workflow that generates:
+     output/github-contribution-grid-snake-dark.svg -->
+<img src="https://raw.githubusercontent.com/aseemraheem/aseemraheem/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
 
-**Web-based SEO analyzer**
-
-Enter any URL and get a full on-page SEO audit — title/meta tag checks, heading structure, image alt text, mobile-friendliness, HTTPS, response time, and keyword density, scored out of 100.
-
-<a href="https://github.com/aseemraheem/seo-audit-tool">
-  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="SEO Audit Tool Repository"/>
-</a>
-
-**Technologies:**
-
-`Python` `Flask` `BeautifulSoup` `SEO`
+</div>
 
 ---
 
-## 🤖 JARVIS 2.0
+## 🎓 Education & Learning
 
-**AI-powered personal voice assistant**
+**Bachelor's studies in Computer Science**  
+Sindh Madressatul Islam University (SMIU) · Karachi, Pakistan
 
-Built with Python and focused on automation, intelligent APIs, voice interaction, and personal productivity.
-
-<a href="https://github.com/aseemraheem/Jarvis-2.0">
-  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="JARVIS Repository"/>
-</a>
-
-**Technologies:**
-
-`Python` `AI` `Automation` `APIs` `Voice Assistant`
+I’m building my foundation through university coursework, independent practice, and project-based learning.
 
 ---
 
-## 💰 SpendWise
+## 🌱 Goals
 
-**Modern expense tracking web application**
-
-Designed to manage income, expenses, savings, and financial activity.
-
-<a href="https://github.com/aseemraheem/spendwise-expense-tracker">
-  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="SpendWise Repository"/>
-</a>
-<a href="https://spendwisebudget.netlify.app">
-  <img src="https://img.shields.io/badge/🚀%20Live%20Demo-2F6F4E?style=for-the-badge" alt="Live Demo"/>
-</a>
-
-**Technologies:**
-
-`HTML` `CSS` `JavaScript` `Web Development`
+- Build useful applications that solve practical problems
+- Develop a stronger foundation in AI and Machine Learning
+- Improve my Python and software development skills
+- Create more complete web applications
+- Learn secure and reliable software development practices
+- Combine technology with creativity and design
+- Collaborate, share knowledge, and keep improving
 
 ---
 
-<p align="center">
-  <a href="https://github.com/aseemraheem?tab=repositories">
-    <img src="https://img.shields.io/badge/🚀%20EXPLORE%20ALL%20PROJECTS-0e75b6?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Projects"/>
-  </a>
-</p>
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aseemraheem)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mr.aseem_raheem)
+[![DEV.to](https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/aseemraheem)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aseemraheem10@gmail.com)
+
+</div>
 
 ---
 
-# 💡 What I Do
+## 📄 Resume
 
-<table>
-<tr>
-<td width="50%">
+<div align="center">
 
-### 💻 Software Development
+[![View My CV](https://img.shields.io/badge/VIEW_MY_CV-4285F4?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/aseemraheem/aseemraheem/blob/main/Aseem_Raheem.pdf)
 
-* Python Development
-* AI & Machine Learning
-* Automation
-* APIs
-* Web Development
-* Problem Solving
-
-</td>
-
-<td width="50%">
-
-### 🎨 Creative & Digital
-
-* Graphic Design
-* Social Media Marketing
-* SEO
-* PPC
-* Content Creation
-* LinkedIn Optimization
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-# 🎯 My Goals
+<div align="center">
 
-* 🚀 Build useful AI-powered applications
-* 🤖 Develop intelligent automation systems
-* 💻 Become a stronger software developer
-* 🧠 Improve my AI & Machine Learning skills
-* 🌐 Build real-world web applications
-* 🎨 Combine technology with creative design
-* 📈 Continue growing in digital marketing
-* 🌍 Collaborate on meaningful projects
+### 💡 Build. Learn. Improve. Repeat.
 
----
+*“Don't just learn technology. Build with it.”*
 
-# 🌐 Connect With Me
+⭐ Thanks for visiting my profile!
 
-<p align="center">
-
-<a href="https://github.com/aseemraheem">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://instagram.com/mr.aseem_raheem">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<a href="https://dev.to/aseemraheem">
-  <img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="DEV.to"/>
-</a>
-
-<a href="mailto:aseemraheem10@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-</p>
-
----
-
-# 📄 Resume
-
-<p align="center">
-  <a href="https://github.com/aseemraheem/aseemraheem/blob/main/Aseem_Raheem.pdf">
-    <img src="https://img.shields.io/badge/📄%20VIEW%20MY%20CV-4285F4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View CV"/>
-  </a>
-</p>
-
----
-
-## 💡 Developer Philosophy
-
-<p align="center">
-  <i>"Don't just learn technology. Build with it."</i>
-</p>
-
-<h3 align="center">
-⚡ Building • Learning • Designing • Automating
-</h3>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+</div>
