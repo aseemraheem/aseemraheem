@@ -1,6 +1,6 @@
-<div align="center">
+# 👋 Hey, I'm Aseem Raheem!
 
-# Hey, I'm Aseem Raheem 👋
+<div align="center">
 
 ### Computer Science Student | AI & Python Enthusiast | Graphic Designer
 
@@ -68,6 +68,7 @@ I enjoy learning through hands-on practice and building projects that help me un
 </p>
 
 ### Design & Digital Marketing
+
 `Adobe Photoshop` · `Adobe Illustrator` · `Figma` · `SEO` · `PPC` · `Social Media Marketing` · `Content Design`
 
 ---
@@ -77,6 +78,7 @@ I enjoy learning through hands-on practice and building projects that help me un
 Here are some projects from my learning and development journey. Visit the repositories for source code and implementation details.
 
 ### 🔍 SEO & Content Audit Tool
+
 A web-based tool that checks key on-page SEO elements, including page titles, meta descriptions, heading structure, image alt text, HTTPS, response time, and keyword usage.
 
 **Built with:** `Python` `Flask` `BeautifulSoup`
@@ -84,6 +86,7 @@ A web-based tool that checks key on-page SEO elements, including page titles, me
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/aseemraheem/seo-audit-tool)
 
 ### 🤖 JARVIS 2.0
+
 A Python-based personal voice assistant project focused on voice interaction, automation, and productivity features.
 
 **Built with:** `Python` `Speech Recognition` `Text-to-Speech` `Automation`
@@ -91,6 +94,7 @@ A Python-based personal voice assistant project focused on voice interaction, au
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/aseemraheem/Jarvis-2.0)
 
 ### 💰 SpendWise
+
 A web-based expense tracking application designed to help users organize income, expenses, savings, and financial activity.
 
 **Built with:** `HTML` `CSS` `JavaScript`
@@ -99,6 +103,7 @@ A web-based expense tracking application designed to help users organize income,
 [![Live Demo](https://img.shields.io/badge/Live_Demo-2F6F4E?style=for-the-badge)](https://spendwisebudget.netlify.app)
 
 ### 🌐 Client–Server Communication System
+
 A C++ client-server application demonstrating TCP communication using Winsock2.
 
 **Built with:** `C++` `TCP/IP` `Winsock2`
@@ -118,21 +123,34 @@ A C++ client-server application demonstrating TCP communication using Winsock2.
 <div align="center">
 
 <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=aseemraheem&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Aseem's GitHub statistics" />
+
 <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aseemraheem&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=aseemraheem&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aseemraheem&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+</div>
+
+### 📈 GitHub Contribution Activity
+
+<div align="center">
+
+<a href="https://github.com/aseemraheem">
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aseemraheem&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true&custom_title=Aseem's%20GitHub%20Contribution%20Activity" width="100%" alt="Aseem's GitHub Contribution Activity Graph" />
+
+</a>
 
 </div>
+
+---
 
 ### 🐍 Contribution Snake
 
 <div align="center">
 
-<!-- To enable this animation, configure the GitHub Actions workflow that generates:
-     output/github-contribution-grid-snake-dark.svg -->
-<img src="https://raw.githubusercontent.com/aseemraheem/aseemraheem/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
+<img src="https://raw.githubusercontent.com/aseemraheem/aseemraheem/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 
 </div>
 
@@ -143,7 +161,7 @@ A C++ client-server application demonstrating TCP communication using Winsock2.
 **Bachelor's studies in Computer Science**  
 Sindh Madressatul Islam University (SMIU) · Karachi, Pakistan
 
-I’m building my foundation through university coursework, independent practice, and project-based learning.
+I'm building my foundation through university coursework, independent practice, and project-based learning.
 
 ---
 
